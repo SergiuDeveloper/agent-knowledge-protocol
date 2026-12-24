@@ -1,0 +1,21 @@
+{
+  "name": "akp",
+  "owner": {
+    "name": "Marian-Sergiu Nistor"
+  },
+  "metadata": {
+    "description": "Agent Knowledge Protocol plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "akp",
+      "source": "./plugins/akp",
+      "description": "Answers proved from facts, with every fact cited to its provider: the AKP MCP server and the akp-answers skill."
+    },
+    {
+      "name": "akp-provider",
+      "source": "./plugins/akp-provider",
+      "description": "For running your own AKP provider: the akp-provider skill."
+    }
+  ]
+}

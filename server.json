@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.agent-knowledge-protocol/akp",
+  "title": "Agent Knowledge Protocol",
+  "description": "Answers for AI agents proved in Prolog from cited facts served by independent knowledge providers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agent-knowledge-protocol.com",
+  "repository": {
+    "url": "https://github.com/SergiuDeveloper/agent-knowledge-protocol",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://agent-knowledge-protocol.com/static/logo.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent-knowledge-protocol.com/mcp"
+    }
+  ]
+}
