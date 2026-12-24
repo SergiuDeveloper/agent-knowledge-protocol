@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "akp": { "type": "http", "url": "https://agent-knowledge-protocol.com/v1/mcp" }
+  }
+}

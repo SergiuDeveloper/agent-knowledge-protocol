@@ -1,0 +1,10 @@
+{
+  "name": "akp-provider",
+  "version": "1.0.0",
+  "description": "Run an Agent Knowledge Protocol provider: the akp-provider skill sets up the kit, turns articles or your documents into facts, serves them and registers with the network.",
+  "author": { "name": "Marian-Sergiu Nistor" },
+  "homepage": "https://agent-knowledge-protocol.com/join",
+  "repository": "https://github.com/SergiuDeveloper/agent-knowledge-protocol",
+  "license": "MIT",
+  "keywords": ["knowledge", "facts", "provider", "mcp"]
+}

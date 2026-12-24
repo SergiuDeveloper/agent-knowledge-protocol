@@ -1,0 +1,8 @@
+akp.key
+akp.json
+work/
+facts/
+.venv/
+__pycache__/
+*.pyc
+.git/
